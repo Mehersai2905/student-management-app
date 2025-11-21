@@ -1,0 +1,96 @@
+/* ===== HEADER & NAVBAR ===== */
+header {
+  background-color: #4CAF50; /* green bar */
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #4CAF50;
+}
+
+nav a.active {
+  background-color: white;
+  color: #4CAF50;
+}
+
+/* ===== FORM CONTAINER ===== */
+.student-form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* FORM LABELS */
+.student-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* INPUT FIELDS */
+.student-form input {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.student-form input:focus {
+  border-color: #4CAF50;
+}
+
+/* SUBMIT BUTTON */
+.student-form button {
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.student-form button:hover {
+  background-color: #45a049;
+}
+
+/* ===== ERROR MESSAGE ===== */
+p {
+  text-align: center;
+  color: red;
+  margin-bottom: 15px;
+  font-weight: bold;
+}

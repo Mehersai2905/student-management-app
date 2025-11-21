@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <h1>Student Management System</h1>
+    <nav>
+        <a href="{{ url_for('home') }}" class="active">Home</a>
+        <a href="{{ url_for('add_student') }}">Add Student</a>
+        <a href="{{ url_for('view_students') }}">View Students</a>
+    </nav>
+</header>
+<div class="dashboard">
+    <div class="card">
+        <h3>Total Students</h3>
+        <p>Manage your students easily</p>
+    </div>
+    <div class="card">
+        <h3>Active Courses</h3>
+        <p>6</p>
+    </div>
+    <div class="card">
+        <h3>Upcoming Exams</h3>
+        <p>2</p>
+    </div>
+</div>
+</body>
+</html>
